@@ -38,9 +38,9 @@ target 'Runner' do
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
 
   # Pin transitive Banuba pods to the SDK version: specs declare '>= <version>' ranges, which can pull a newer ABI-incompatible build
-  pod 'BanubaUtilities', '1.55.0'
-  pod 'BanubaVideoEditorCore', '1.55.0'
-  pod 'BanubaLicenseServicingSDK', '1.55.0'
+  pod 'BanubaUtilities', '1.55.2'
+  pod 'BanubaVideoEditorCore', '1.55.2'
+  pod 'BanubaLicenseServicingSDK', '1.55.2'
 end
 
 post_install do |installer|
