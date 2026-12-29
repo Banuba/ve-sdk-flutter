@@ -197,3 +197,12 @@ Initial version of Banuba Video Editor SDK Flutter plugin
 ## 0.49.0
 
 - Supports Video Editor 1.55.0
+
+## 0.50.0
+
+- Supports Video Editor 1.55.1 (Android) and 1.55.2 (iOS)
+
+## 0.51.0
+
+- Supports Video Editor 1.55.3 (Android and iOS)
+- Fixes the crash in the Speed tool in minified Android release builds
